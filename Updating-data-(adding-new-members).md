@@ -1,7 +1,7 @@
 Here are the instructions for updating the data, which could include adding new members, fixing misspellings in existing members' names, or anything which changes the spreadsheet.
 
  1. Visit [the spreadsheet](https://docs.google.com/spreadsheets/d/1h6dVJKtETWX3Kr9PT6EaLu0gGavdi8Gnj4IlX155pfY/edit?usp=sharing) and edit the desired fields (or, add new rows on the end for new members).
-    - Note: if you need edit permission, [just request it](https://support.google.com/docs/answer/6239515?hl=en&co=GENIE.Platform%3DDesktop).
+    - **Note:** if you need edit permission, [just request it](https://support.google.com/docs/answer/6239515?hl=en&co=GENIE.Platform%3DDesktop).
  2. Download the new spreadsheet data into the git repository
     - If you're non-technical, ask me to do this for you.
     - `npm install`
