@@ -12,6 +12,7 @@ It's fairly easy to add new members to the family tree. You can also follow thes
     Joe Smith | ... | Fall 2011
     Alex Brown | Joseph Smith | Fall 2011
 
+    - To help get this right, the spreadsheet will actually autocomplete the Big's name (Column B) based on the values you've already filled in Column A. Just start typing a few letters of the Big's name and you'll see a suggestion to autofill.
     - It's OK to update old rows to change someone's name (like if they prefer a nickname). Just make sure to update every row with that person's name so the spreadsheet stays consistent.
 4. Send me an email to let me know when you're done editing the spreadsheet.
 
