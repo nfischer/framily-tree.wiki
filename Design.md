@@ -1,37 +1,29 @@
 # Where this all started
 
-During college, I volunteered to maintain my fraternity's "family tree:" a graph representing the big bro/little bro pairings of each member. For those who aren't familiar, each member of the fraternity is the "little bro" to exactly one other member of the fraternity (their "big bro"). A given member could have zero or more little bros.
+During college, I volunteered to maintain my fraternity's "family tree:" a hierarchy showing the pairings of little bros & big bros. Everybody has one big bro; a big bro may have one, multiple, or even zero little bros. We also gave names to our families, originally dividing into two main groups named the Saints and the Regulators. Over time guys decided to spin off their own families (ex. the Liberators spun out from the Saints).
 
-I started out by creating a [Microsoft Office Visio](https://en.wikipedia.org/wiki/Microsoft_Visio) document, where I manually added a flowchart box for each new fraternity member. If I didn't have enough visual room for that member, I had to make room by moving everyone else. Not a fun process.
+I originally maintained the family tree using flowchart software ([Microsoft Office Visio](https://en.wikipedia.org/wiki/Microsoft_Visio)). This worked in the beginning, but as the families grew in size it was no longer manageable to fit everyone on one page. After graduation, I decided to build a website for the family tree and automate the work of arranging everybody. Thus, the Framily Tree website was born!
 
-Because no one owns Visio, I shared this document as a PDF. Unfortunately, the Visio format meant that someone needs to own a copy of that software in order to update the data.
+## Computer Science background
 
-# Design goals
+In computer science terminology, we call this a **Tree data structure**. This data structure is defined by **nodes** which will each have zero or more **child nodes**. This concept maps nicely to what we're trying to track: each fraternity member is represented by a node, and their little bros (if they have any) are represented by child nodes. Each of the different families (ex. Saints, Regulators, etc.) are represented as their own tree graph.
 
-As graduation approached, I wanted to make this family tree data more shareable and easier to maintain. I brainstormed some ideas to improve the tree:
+## Design
+
+The main design parameters for this project were:
 
 1. Easy to maintain/update
 2. Easy to share
 3. Interactive
-4. Free to maintain (fraternities don't have money to allocate for servers)
+4. Free to host the family tree website
 
-To make it both interactive and shareable, it really needs to be a website. To keep it free, hosting on Github Pages seemed like a good option. As I was building this, a Google Spreadsheet seemed like a good interface to enter the data, and was easy to access.
+This led to a few key pieces of technology:
 
-Github Pages only lets you deploy static sites, so that meant I had to figure out how to build this without a backend, and still link it to a Google Spreadsheet in an easy-to-use manner.
+1. Google Sheets to keep track of the big bro/little bro data
+2. Needs to be a website for easiest shareability
+3. Use [Vis JS](https://visjs.org/) for an interactive graph
+4. Use GitHub Pages for free hosting
 
-## The resulting design
+## Design consequences and trade-offs
 
-This is divided into a few different parts:
-
-1. The [static site](https://nfischer.github.io/framily-tree/) (containing JavaScript code to generate the tree from the data)
-2. A [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1h6dVJKtETWX3Kr9PT6EaLu0gGavdi8Gnj4IlX155pfY/edit?usp=sharing) holding the raw data (free & easy to use)
-3. The tools to link these parts together (npm scripts to convert the Google Spreadsheet into JSON format and commit this JSON into the repo)
-
-A nice aspect of this design is that updating the data is fairly straightforward:
-
- 1. Edit the Google Spreadsheet as desired
- 2. `$ npm run easyMode` (this command downloads data, commits into the repo, and deploys the site)
-
-## Design consequences
-
-One strength to this design is that data entry errors won't immediately break the site (deploys are not automatic, and can be easily rolled back with a `git revert`). On the other hand, it's non-intuitive that updating the data doesn't instantly update the family tree on the site (see [issue #1](https://github.com/nfischer/framily-tree/issues/1)). It also requires that the individual managing the data also has commit power in the repo (and understands commandline basics).
+Although GitHub Pages is free for hosting, this only hosts the "frontend" of the site. To keep this totally free, the Framily Tree project has to work without a need for the backend. Normally a backend would be used to facilitate communication between the frontend (the web page) and the data storage (our Google Spreadsheet); since we don't have a backend, the workaround is: after updating the spreadsheet, I use a commandline tool to pull down the Google Sheet data, parse it, save the data as a JSON file which is bundled directly into the website, and publish the changes to the website. This gets the job done, but it would be nice to have the option to skip the intermediate step and let the website pull directly from the spreadsheet (see [issue #1](https://github.com/nfischer/framily-tree/issues/1)).
