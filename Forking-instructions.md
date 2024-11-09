@@ -39,6 +39,24 @@ Next, edit the file `scripts/getData.js` and change `SPREADSHEET_ID` to be
 whatever your spreadsheet ID is on your forked Google Spreadsheet (it's the part of the
 URL between `spreadsheets/d/` and `/edit#gid=0`).
 
+## Get a Google API key (free)
+
+This project has an automated script which you can use to sync the data from the
+Google spreadsheet to the JSON data in this project. This automated script
+requires a Google API key which you can get for free.
+
+You can create an API key here:
+https://console.developers.google.com/apis/credentials. Give it a descriptive
+name (ex. "family tree spreadsheet") and make sure it has access to the **Google
+Sheets API**. Copy the API key—it looks like a string of 39 numbers, letters,
+and hyphens ('-')—and go back to your cloned GitHub project. Create a file named
+`local-api-key.txt` in the cloned project on your computer. Edit the file and
+paste in the API key you copied in the previous step.
+
+**Do not `git commit` this file.** The `local-api-key.txt` file should only
+exist on your computer (do not push this file to GitHub). The file should
+automatically be ignored due to a rule in the `.gitignore` file.
+
 ## Adding your data
 
 Add in whatever data you like in your new spreadsheet. You can append to the
