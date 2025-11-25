@@ -1,6 +1,6 @@
 It's fairly easy to add new members to the family tree. You can also follow these same steps to fix misspellings, update to use someone's preferred nickname, or whatever changes you need to make.
 
-**Your part**:
+## Your part
 
 1. Request **edit access** for [the spreadsheet]. You can just email me at ntfschr@gmail.com and briefly explain who you are and that you're in Theta Chi fraternity at UCLA.
 2. Once I grant edit access, visit [the spreadsheet] and add rows at the end of the doc for new members.
@@ -16,7 +16,7 @@ It's fairly easy to add new members to the family tree. You can also follow thes
     - It's OK to update old rows to change someone's name (like if they prefer a nickname). Just make sure to update every row with that person's name so the spreadsheet stays consistent.
 4. Send me an email to let me know when you're done editing the spreadsheet.
 
-**My part:**
+## My part
 
 This isn't too hard for me to do, I'm just writing down these notes so I don't forget. If you're a technical person and you're feeling up to it, feel free to try this out yourself and create a GitHub Pull Request.
 
@@ -41,7 +41,7 @@ git push origin main
 npm run deploy
 ```
 
-**Now go check the website:**
+## Now go check the website
 
 Changes may take up to 30 minutes to be visible. **TL;DR the simplest option is to wait 30 minutes and then visit https://nfischer.github.io/framily-tree/. The latest updates should be visible in the website at that point. Let me know if anything looks wrong.**
 
