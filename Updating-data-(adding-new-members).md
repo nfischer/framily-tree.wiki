@@ -5,12 +5,12 @@ It's fairly easy to add new members to the family tree. You can also follow thes
 1. Request **edit access** for [the spreadsheet]. You can just email me at ntfschr@gmail.com and briefly explain who you are and that you're in Theta Chi fraternity at UCLA.
 2. Once I grant edit access, visit [the spreadsheet] and add rows at the end of the doc for new members.
     - If you're deleting rows, let me know why over email (there could be good reasons for this, but I have to ask in case this was an accident).
-3. **Note:** be careful to spell names consistently. Specifically, make sure you spell the big's name the same way it's spelled for their own row. As an example, the following would break the site because "Joe Smith" and "Joseph Smith" are spelled differently:
+3. **Note:** be careful to spell names consistently. Specifically, make sure you spell the big's name the same way it's spelled for their own row, and make sure you use consistent names/nicknames. As an example, the following would break the site because "Joe Jones" and "Joseph Jones" don't match (one row uses a nickname):
 
     name | big | pledgeclass
     ---- | --- | -----------
-    Joe Smith | ... | Fall 2011
-    Alex Brown | Joseph Smith | Fall 2011
+    Joe Miller | ... | Fall 2011
+    Alex Brown | Joseph Miller | Fall 2011
 
     - To help get this right, the spreadsheet will actually autocomplete the Big's name (Column B) based on the values you've already filled in Column A. Just start typing a few letters of the Big's name and you'll see a suggestion to autofill.
     - It's OK to update old rows to change someone's name (like if they prefer a nickname). Just make sure to update every row with that person's name so the spreadsheet stays consistent.
