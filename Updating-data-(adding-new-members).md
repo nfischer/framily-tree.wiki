@@ -14,7 +14,28 @@ It's fairly easy to add new members to the family tree. You can also follow thes
 
     - To help get this right, the spreadsheet will actually autocomplete the Big's name (Column B) based on the values you've already filled in Column A. Just start typing a few letters of the Big's name and you'll see a suggestion to autofill.
     - It's OK to update old rows to change someone's name (like if they prefer a nickname). Just make sure to update every row with that person's name so the spreadsheet stays consistent.
-4. Send me an email to let me know when you're done editing the spreadsheet.
+4. In the top toolbar of the google sheet, there should be a menu option saying "Framily Tree". Once you feel satisfied with your edits, hit the **"Update Website"** option to update the data on the site.
+    - The "Validate Spreadsheet" option checks for any typos or errors in the spreadsheet, highly recommend running this as you edit to make sure you don't make any errors, but the next menu option runs this as well anyways to double check before updating the live site. Any errors will be marked in red on the spreadsheet.
+    - The "Update Website" option will validate the data in the spreadsheet, then call the GitHub API to activate a workflow to pull the spreadsheet and update the data in the repository (where the code is hosted).
+
+<img width="721" height="109" alt="image" src="https://github.com/user-attachments/assets/56507753-7f62-4255-80dd-cca178ae4ad4" />
+
+_Upon your first use of this menu, you may run into a pop-up asking you to authorize the script to run. Follow through and grant all permissions! This will let the Google App script run to let us update the site. See photos below as a walkthrough._
+
+- Follow through with the pop-up asking to authorize
+- Select your Google Account that you have editor access with
+- It's going to say Google hasn't verified the app and try to get you to go back to safety, instead hit the **Advanced** option
+- Select the "Go to Theta Chi Brothers (unsafe)" option
+- Grant ALL of the permissions and checkboxes necessary
+
+<img width="1100" height="auto" alt="image" src="https://github.com/user-attachments/assets/c3a57e35-6865-4392-ab24-5219785e25c1" />
+<img width="420" height="auto" alt="image" src="https://github.com/user-attachments/assets/f7db0145-a0af-43bf-984d-476f259d3d0b" />
+<img width="420" height="auto" alt="image" src="https://github.com/user-attachments/assets/9dc4623c-cea5-4a82-81e6-c341e4730339" />
+<img width="420" height="auto" alt="image" src="https://github.com/user-attachments/assets/7e49d4b6-08ac-4467-9045-db649828faef" />
+<img width="420" height="auto" alt="image" src="https://github.com/user-attachments/assets/53b8f9d0-fdc9-4306-9c97-dde5ddbe6618" />
+
+
+_If these steps don't seem to work, send me an email so I can look into it!_
 
 ## My part
 
