@@ -80,7 +80,7 @@ Once you're satisfied with the changes, commit the changes (`git commit -am
 GitHub Pages (`npm run deploy`). After a minute or two, you should be able to
 view them at `https://[YourUsernameGoesHere].github.io/framily-tree`.
 
-## Automating data updates from the spreadsheet
+## Automating data updates directly from the spreadsheet
 
 On the original spreadsheet, if you did choose to clone it, in the Apps Scripts comes with it a script that provides a menu of options that lets you directly update the repository from the spreadsheet. This actually calls the GitHub API from the sheet to trigger a workflow in the repository that pulls the data from the spreadsheet and merges them to the appropriate branches, effectively updating the site within seconds.
 
